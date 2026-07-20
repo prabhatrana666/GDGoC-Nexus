@@ -1,0 +1,7 @@
+.register-card {
+  max-width: 480px;
+}
+
+.register-card .auth-form {
+  gap: 16px;
+}
