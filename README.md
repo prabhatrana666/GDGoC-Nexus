@@ -112,12 +112,6 @@ The platform follows a modern React architecture with Firebase backend services,
 
 # 📸 Screenshots
 
-## Home
-
-![Home](./screenshots/home.png)
-
----
-
 ## Login
 
 ![Dashboard](./public/login.png)
@@ -126,7 +120,7 @@ The platform follows a modern React architecture with Firebase backend services,
 
 ## Event Page
 
-![Events](./screenshots/events.png)
+![Events](./public/events.png)
 
 ---
 
