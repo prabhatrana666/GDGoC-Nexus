@@ -2,6 +2,7 @@ import React from 'react';
 import { Routes, Route, Navigate } from 'react-router-dom';
 import { Toaster } from 'react-hot-toast';
 import './App.css';
+import ForgotPassword from './components/Auth/ForgotPassword';
 
 // Components
 import Navbar from './components/Layout/Navbar';
@@ -81,7 +82,8 @@ function App() {
                 <EventList />
               </ProtectedRoute>
             } />
-            
+            <Route path="/reset-password" element={<ForgotPassword />} />
+
             <Route path="/members" element={
               <ProtectedRoute>
                 <MemberDirectory />
