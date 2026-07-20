@@ -142,6 +142,9 @@ If you found this project helpful, consider giving it a **Star ⭐**.
 It helps others discover the project and motivates future improvements.
 
 ---
+## Contributing
+
+Contributions are welcome. Feel free to create an issue or submit a pull request for improvements.
 
 <p align="center">
 
