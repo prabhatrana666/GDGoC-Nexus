@@ -1,108 +1,240 @@
 # 🚀 GDGoC Nexus
 
 <p align="center">
-  <img src="./public/main.png" alt="GDGoC Nexus Logo" width="120"/>
+  <img src="./public/main.png" width="140" alt="GDGoC Nexus Logo">
 </p>
 
-<h3 align="center">
-A Developer Community Management Platform for GDGoC PSIT
-</h3>
+<h2 align="center">
+A Modern Community Management Platform for Google Developer Groups on Campus (GDGoC) PSIT
+</h2>
 
 <p align="center">
-  <a href="https://gdoc-nexus.netlify.app/">
-    🌐 Live Demo
-  </a>
+
+![React](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-7-646CFF?logo=vite)
+![Firebase](https://img.shields.io/badge/Firebase-Backend-orange?logo=firebase)
+![Redux Toolkit](https://img.shields.io/badge/Redux_Toolkit-State_Management-764ABC?logo=redux)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-5-7952B3?logo=bootstrap)
+![PWA](https://img.shields.io/badge/PWA-Enabled-blue)
+![Netlify](https://img.shields.io/badge/Hosted-Netlify-success?logo=netlify)
+
+</p>
+
+<p align="center">
+
+🌐 **Live Demo**
+
+https://gdoc-nexus.netlify.app/
+
 </p>
 
 ---
 
-## 📌 Overview
+# 📖 Table of Contents
 
-**GDGoC Nexus** is an all-in-one community management platform designed to help **Google Developer Groups on Campus (GDGoC) PSIT** streamline event management, member engagement, attendance tracking, and contributor recognition.
-
-The platform provides a centralized ecosystem where students can discover events, participate in activities, track contributions, and connect with the developer community.
+- Overview
+- Features
+- Screenshots
+- Tech Stack
+- Architecture
+- Installation
+- Environment Variables
+- Roadmap
+- Contributing
+- Developer
 
 ---
 
-## 🎯 Problem Statement
+# 📌 Overview
 
-Managing a growing developer community involves challenges such as:
+GDGoC Nexus is a scalable community management platform built specifically for **Google Developer Groups on Campus (GDGoC) PSIT**.
 
-- Difficulty tracking member participation
-- Manual event registration management
-- Attendance tracking issues
-- Lack of contributor recognition
-- Limited visibility into community growth
+It enables organizers to efficiently manage events, registrations, attendance, community members, contribution tracking, and leaderboards—all from a centralized dashboard.
 
-GDGoC Nexus solves these challenges by providing a digital platform for efficient community operations.
+The platform follows a modern React architecture with Firebase backend services, responsive design, and real-time data synchronization.
+
+---
+
+# 🎯 Key Highlights
+
+- 🚀 Modern React Architecture
+- 🔥 Firebase Authentication
+- 📊 Real-time Firestore Database
+- 🏆 Community Leaderboard
+- 📅 Event Management
+- 📱 Progressive Web App
+- ⚡ Lightning Fast Performance
+- 🎨 Smooth Animations
+- 📲 Fully Responsive
+- 🔐 Secure Authentication
 
 ---
 
 # ✨ Features
 
-## 👨‍💻 Member Features
+## 👨‍💻 Member Portal
 
-- 🔐 Secure authentication
-- 👤 User profile management
-- 📅 Explore upcoming events
-- 📝 Register for events
-- 🏆 Contribution points tracking
-- 📊 Community leaderboard
+- Login / Signup
+- Google Authentication
+- User Dashboard
+- Profile Management
+- Register for Events
+- QR Attendance
+- Leaderboard
+- Contribution Tracking
 
+---
+
+## 👨‍💼 Admin Dashboard
+
+- Create Events
+- Update Events
+- Delete Events
+- Manage Members
+- View Registrations
+- Attendance Analytics
+- Community Statistics
+
+---
 
 ## 🚀 Additional Features
 
-- ⚡ Real-time data updates
-- 📱 Progressive Web App (PWA) support
-- 📲 Responsive design for all devices
-- 🎨 Smooth animations and modern UI
-- 🔥 Firebase-powered backend
+- Firebase Authentication
+- Firestore Database
+- Firebase Storage
+- Protected Routes
+- Lazy Loading
+- Responsive UI
+- Framer Motion Animations
+- PWA Support
 
 ---
 
-# Tech Stack
+# 📸 Screenshots
 
-## Frontend
+## Home
 
-| Technology | Purpose |
-|------------|---------|
-| React.js | User Interface |
+![Home](./screenshots/home.png)
+
+---
+
+## Login
+
+![Dashboard](./public/login.png)
+
+---
+
+## Event Page
+
+![Events](./screenshots/events.png)
+
+---
+
+## Admin Dashboard
+
+![Admin](./public/dashbord.png)
+
+---
+
+# ⚙ Tech Stack
+
+| Technology | Usage |
+|------------|------|
+| React 19 | Frontend |
 | Redux Toolkit | State Management |
-| React Router | Navigation |
-| Bootstrap | Responsive UI |
-| Framer Motion | Animations |
+| Bootstrap 5 | UI |
+| React Router | Routing |
+| Firebase Auth | Authentication |
+| Firestore | Database |
+| Firebase Storage | Storage |
+| Framer Motion | Animation |
 | Vite | Build Tool |
-
-## Backend & Services
-
-| Technology | Purpose |
-|------------|---------|
-| Firebase Authentication | User Authentication |
-| Firebase Firestore | Database |
-| Firebase Storage | File Management |
-
-## Deployment
-
-| Platform | Usage |
-|----------|-------|
-| Netlify | Frontend Hosting |
-| Firebase | Backend Services |
+| Netlify | Deployment |
 
 ---
 
-## 🚀 Getting Started
+# 🏗 Project Architecture
+
+```text
+src
+│
+├── assets
+├── components
+│   ├── common
+│   ├── layout
+│   ├── dashboard
+│   ├── events
+│   └── auth
+│
+├── firebase
+├── redux
+├── pages
+├── routes
+├── hooks
+├── services
+├── utils
+│
+├── App.jsx
+└── main.jsx
+├── .env
+├── package.json
+├── vite.config.js
+└── README.md
+
+# 🚀 Getting Started
+
+## Prerequisites
+
+Before running the project, make sure you have:
+
+- Node.js (v16 or higher)
+- npm or Yarn
+- A Firebase project with the required configuration
+
+---
+
+## Installation
+
+### 1. Clone the Repository
 
 ```bash
 git clone https://github.com/prabhatrana666/GDGoC-Nexus.git
-
-cd prabhat-portfolio
-
-npm install
-
-npm run dev
 ```
 
-Production Build
+### 2. Navigate to the Project Directory
+
+```bash
+cd GDGoC-Nexus
+```
+
+### 3. Install Dependencies
+
+```bash
+npm install
+```
+
+### 4. Configure Environment Variables
+
+Create a `.env` file in the project root (or copy `.env.example` if available) and add your Firebase configuration.
+
+```env
+VITE_FIREBASE_API_KEY=
+VITE_FIREBASE_AUTH_DOMAIN=
+VITE_FIREBASE_PROJECT_ID=
+VITE_FIREBASE_STORAGE_BUCKET=
+VITE_FIREBASE_MESSAGING_SENDER_ID=
+VITE_FIREBASE_APP_ID=
+```
+
+### 5. Start the Development Server
+
+```bash
+npm start
+```
+
+---
+
+## Production Build
 
 ```bash
 npm run build
@@ -110,44 +242,53 @@ npm run build
 
 ---
 
-# 📈 Performance Goals
+## Preview Production Build
 
-* ⚡ Fast and optimized application loading
-* 📱 Responsive experience across all devices
-* 🔄 Efficient state management with Redux Toolkit
-* 🔥 Real-time data synchronization with Firebase
-* 🎨 Smooth animations and interactive UI experience
-* 🚀 Scalable architecture for future community growth
-* 🔐 Secure authentication and data handling
-* 📊 Optimized rendering and improved user experience
+```bash
+npm run preview
+```
 
 # 👨‍💻 Developer
 
-**Prabhat Rana**
+<div align="center">
 
-Frontend Developer
+## **Prabhat Rana**
+**Frontend Developer**
 
-GitHub → https://github.com/prabhatrana666
+[![GitHub](https://img.shields.io/badge/GitHub-prabhatrana666-181717?logo=github)](https://github.com/prabhatrana666)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Prabhat%20Rana-0A66C2?logo=linkedin)](https://linkedin.com/in/prabhat-rana)
+[![Portfolio](https://img.shields.io/badge/Portfolio-prabhatrana.online-00C853?logo=google-chrome&logoColor=white)](https://prabhatrana.online)
 
-LinkedIn → https://linkedin.com/in/prabhat-rana
-
-Portfolio → https://prabhatrana.online/
+</div>
 
 ---
 
 # ⭐ Support
 
-If you found this project helpful, consider giving it a **Star ⭐**.
+If you found this project helpful, please consider giving it a **Star ⭐**.
 
-It helps others discover the project and motivates future improvements.
+Your support helps the project reach more developers and motivates future improvements.
 
 ---
-## Contributing
 
-Contributions are welcome. Feel free to create an issue or submit a pull request for improvements.
+## 🤝 Contributing
 
-<p align="center">
+Contributions are always welcome!
 
-Made with ❤️ using React.js by Prabhat Rana
+If you'd like to improve GDGoC Nexus:
 
-</p>
+1. Fork the repository.
+2. Create a new feature branch.
+3. Commit your changes.
+4. Push your branch.
+5. Open a Pull Request.
+
+---
+
+<div align="center">
+
+### Made with ❤️ using React.js & Firebase
+
+**Developed by Prabhat Rana**
+
+</div>
