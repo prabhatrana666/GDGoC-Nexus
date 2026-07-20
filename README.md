@@ -114,19 +114,19 @@ The platform follows a modern React architecture with Firebase backend services,
 
 ## Login
 
-![Dashboard](./public/login.png)
+![Dashboard](https://i.postimg.cc/2SkTZ1jX/login.png)
 
 ---
 
 ## Event Page
 
-![Events](./public/events.png)
+![Events](https://i.postimg.cc/wTdw9WCt/events.png)
 
 ---
 
 ## Admin Dashboard
 
-![Admin](./public/dashbord.png)
+![Admin](https://i.postimg.cc/3x1SSgbY/dashbord.png)
 
 ---
 
