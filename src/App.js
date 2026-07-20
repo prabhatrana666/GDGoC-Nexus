@@ -14,6 +14,7 @@ import MemberDirectory from './components/Members/MemberDirectory';
 import Announcements from './components/Announcements/Announcements';
 import Leaderboard from './components/Leaderboard/Leaderboard';
 import EventForm from './components/Events/EventForm';
+import ForgotPassword from './components/Auth/ForgotPassword';
 
 // Context
 import { useAuth } from './context/AuthContext';
@@ -75,7 +76,8 @@ function App() {
                 <Dashboard />
               </ProtectedRoute>
             } />
-            
+            <Route path="/reset-password" element={<ForgotPassword />} />
+
             <Route path="/events" element={
               <ProtectedRoute>
                 <EventList />

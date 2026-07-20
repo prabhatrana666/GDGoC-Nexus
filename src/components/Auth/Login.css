@@ -146,3 +146,20 @@
 .forgot-link {
   font-size: 0.9rem;
 }
+.input-wrapper {
+  position: relative;
+}
+
+.input-icon {
+  position: absolute;
+  left: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #666;
+}
+
+.input-wrapper input {
+  width: 100%;
+  padding: 12px 12px 12px 40px !important; /* Left padding for icon */
+  box-sizing: border-box;
+}
