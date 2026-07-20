@@ -1,7 +1,7 @@
 # 🚀 GDGoC Nexus
 
 <p align="center">
-  <img src="./public/logo.png" alt="GDGoC Nexus Logo" width="120"/>
+  <img src="./public/main.png" alt="GDGoC Nexus Logo" width="120"/>
 </p>
 
 <h3 align="center">
@@ -50,15 +50,6 @@ GDGoC Nexus solves these challenges by providing a digital platform for efficien
 - 📊 Community leaderboard
 
 
-## 🛠️ Admin Features
-
-- 📌 Create and manage events
-- 👥 Manage community members
-- 📈 Track engagement analytics
-- 🎟️ Monitor event registrations
-- 📱 QR-based attendance management
-
-
 ## 🚀 Additional Features
 
 - ⚡ Real-time data updates
@@ -69,7 +60,7 @@ GDGoC Nexus solves these challenges by providing a digital platform for efficien
 
 ---
 
-# 🏗️ Tech Stack
+# Tech Stack
 
 ## Frontend
 
