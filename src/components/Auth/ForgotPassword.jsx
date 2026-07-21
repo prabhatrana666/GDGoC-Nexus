@@ -123,7 +123,7 @@ const ForgotPassword = () => {
         {/* Footer Info */}
         <div className="forgot-password-footer">
           <p>
-            Need help? <a href="mailto:gdgoc@psit.ac.in">Contact Support</a>
+            Need help? <a href="mailto:prabhatrana.dev@gmail.com">Contact Support</a>
           </p>
         </div>
       </div>
