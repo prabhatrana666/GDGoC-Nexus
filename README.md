@@ -62,7 +62,6 @@ The platform follows a modern React architecture with Firebase backend services,
 - 📊 Real-time Firestore Database
 - 🏆 Community Leaderboard
 - 📅 Event Management
-- 📱 Progressive Web App
 - ⚡ Lightning Fast Performance
 - 🎨 Smooth Animations
 - 📲 Fully Responsive
@@ -79,7 +78,6 @@ The platform follows a modern React architecture with Firebase backend services,
 - User Dashboard
 - Profile Management
 - Register for Events
-- QR Attendance
 - Leaderboard
 - Contribution Tracking
 
