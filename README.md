@@ -104,7 +104,6 @@ The platform follows a modern React architecture with Firebase backend services,
 - Lazy Loading
 - Responsive UI
 - Framer Motion Animations
-- PWA Support
 
 ---
 
@@ -152,14 +151,16 @@ src
 │
 ├── assets
 ├── components
-│   ├── common
-│   ├── layout
-│   ├── dashboard
-│   ├── events
-│   └── auth
+│   ├── Announcements
+│   ├── Auth
+│   ├── Dashboard
+│   ├── Events
+│   └── Layout
+│   └── Leaderboard
+│   └── Members
 │
+├── context
 ├── firebase
-├── redux
 ├── pages
 ├── routes
 ├── hooks
