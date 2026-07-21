@@ -14,8 +14,9 @@ const Footer = () => {
       <div className="footer-content">
         <div className="footer-section">
           <h3>🚀 GDGoC PSIT</h3>
-         <p>Empowering innovators through technology, collaboration, and impactful learning.</p>
-
+         <p>Empowering innovators through technology, collaboration, and impactful learning.
+          
+         </p>
         </div>
 
         <div className="footer-section">
