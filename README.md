@@ -161,10 +161,6 @@ src
 │
 ├── context
 ├── firebase
-├── pages
-├── routes
-├── hooks
-├── services
 ├── utils
 │
 ├── App.jsx
